@@ -1,7 +1,7 @@
 # Open Vocabulary Segmentation Through Iterative CLIP-Guided Refinement
 
 **CS776 — Deep Learning for Computer Vision | IIT Kanpur**  
-**Team G-10:** Aditya Pushkar · Aditya Raut · Ankit Kumar · Divyank Panwar · Godwin Shalom · Harsh Goel · Yash Prabhat
+**Team G-10:**  Godwin Shalom ·  Aditya Pushkar · Aditya Raut · Ankit Kumar · Divyank Panwar · Harsh Goel · Yash Prabhat
 
 ---
 
